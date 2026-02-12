@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbev-hello-world"
+  site-url: "https://miladaghdak.github.io/nbev-hello-world"
+  description: "Hello world with nbdev"
+  repo-branch: main
+  repo-url: "https://github.com/miladaghdak/nbev-hello-world"

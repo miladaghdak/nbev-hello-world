@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbev-hello-world"
+dynamic = ["version"]
+description = "Hello world with nbdev"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "Milad Aghdak", email = "MiladAghdak@hotmail.com"}]
+keywords = ['nbdev']
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/miladaghdak/nbev-hello-world"
+Documentation = "https://miladaghdak.github.io/nbev-hello-world/"
+
+[project.entry-points.nbdev]
+nbev_hello_world = "nbev_hello_world._modidx:d"
+
+[tool.setuptools.dynamic]
+version = {attr = "nbev_hello_world.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["nbev_hello_world"]
+
+[tool.nbdev]
